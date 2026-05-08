@@ -1,0 +1,7 @@
+
+simulation strategy game based on colonization and city building
+
+made in lua with Löve2D
+
+
+
